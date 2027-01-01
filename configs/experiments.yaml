@@ -1,0 +1,17 @@
+# 每组最多 50 轮，预热计入总预算。最后一个 MAE 权重延续至训练结束。
+G0:
+  warm_epochs: 0
+  brain_lr: 0.0001
+  schedule: [1.0]
+G1:
+  warm_epochs: 10
+  brain_lr: 0.0001
+  schedule: [1.0]
+G2:
+  warm_epochs: 10
+  brain_lr: 0.0001
+  schedule: [0.1, 0.325, 0.55, 0.775, 1.0]
+G3:
+  warm_epochs: 10
+  brain_lr: 0.00001
+  schedule: [0.1, 0.325, 0.55, 0.775, 1.0]

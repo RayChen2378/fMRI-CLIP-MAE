@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 399" width="810" height="399">
+<rect width="810" height="399" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="#17344a">
+<text x="26" y="34" font-size="22" font-weight="bold">NSD · 图像检索</text>
+<text x="170" y="76" font-weight="bold">Top-1</text>
+<text x="485" y="76" font-weight="bold">Top-5</text>
+<text x="26" y="114" font-weight="bold">subj01</text>
+<text x="40" y="158">G0 · n=3</text>
+<rect x="170" y="143" width="212" height="16" fill="#edf2f5"/>
+<rect x="170" y="143" width="53.78" height="16" fill="#355c85"/>
+<text x="395" y="158" fill="#355c85" font-weight="bold">25.37%</text>
+<rect x="485" y="143" width="212" height="16" fill="#edf2f5"/>
+<rect x="485" y="143" width="122.82" height="16" fill="#355c85"/>
+<text x="710" y="158" fill="#355c85" font-weight="bold">57.93%</text>
+<text x="40" y="202">G3 · n=3</text>
+<rect x="170" y="187" width="212" height="16" fill="#edf2f5"/>
+<rect x="170" y="187" width="58.09" height="16" fill="#05776c"/>
+<text x="395" y="202" fill="#05776c" font-weight="bold">27.40%</text>
+<rect x="485" y="187" width="212" height="16" fill="#edf2f5"/>
+<rect x="485" y="187" width="125.79" height="16" fill="#05776c"/>
+<text x="710" y="202" fill="#05776c" font-weight="bold">59.33%</text>
+<text x="26" y="246" font-weight="bold">subj02</text>
+<text x="40" y="290">G0 · n=3</text>
+<rect x="170" y="275" width="212" height="16" fill="#edf2f5"/>
+<rect x="170" y="275" width="45.16" height="16" fill="#355c85"/>
+<text x="395" y="290" fill="#355c85" font-weight="bold">21.30%</text>
+<rect x="485" y="275" width="212" height="16" fill="#edf2f5"/>
+<rect x="485" y="275" width="107.84" height="16" fill="#355c85"/>
+<text x="710" y="290" fill="#355c85" font-weight="bold">50.87%</text>
+<text x="40" y="334">G3 · n=3</text>
+<rect x="170" y="319" width="212" height="16" fill="#edf2f5"/>
+<rect x="170" y="319" width="48.83" height="16" fill="#05776c"/>
+<text x="395" y="334" fill="#05776c" font-weight="bold">23.03%</text>
+<rect x="485" y="319" width="212" height="16" fill="#edf2f5"/>
+<rect x="485" y="319" width="111.30" height="16" fill="#05776c"/>
+<text x="710" y="334" fill="#05776c" font-weight="bold">52.50%</text>
+<text x="26" y="385" font-size="14">测试集每次 1,000 张候选图像 · n 为种子数 · 各列从 0 至 100%</text>
+</g></svg>

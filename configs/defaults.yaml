@@ -1,0 +1,12 @@
+# 相对路径以执行命令时所在的目录为准，命令行参数优先。
+data: ./data/webdataset_avg_new
+out: ./runs
+clip_model: openai/clip-vit-base-patch32
+mae_model: facebook/vit-mae-base
+train_mask: 0.75
+batch_size: 32
+lr: 0.0001
+weight_decay: 0.001
+min_epochs: 10
+patience: 7
+budget: 50
