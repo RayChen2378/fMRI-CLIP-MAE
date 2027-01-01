@@ -104,7 +104,7 @@ subj02 的文件放入相同目录，将文件名中的被试编号换为 subj02
 
 预训练视觉模型从上方两个 Hugging Face 链接获取。任务权重有两种获取方式。
 
-1. 使用随项目单独交接的 `NSD-mask75-checkpoints.zip`。目前没有公开下载链接。包内是两名被试、种子 42/43/44、G0/G3 各自的 `best_top1.pt`，仅含可训练参数与配置。[逐文件 SHA-256 清单](results/tables/checkpoints.csv)同时记录所选轮次。解压到独立目录，避免覆盖自行训练的权重。
+1. 从 [GitHub Releases 下载 NSD-mask75-checkpoints.zip](https://github.com/RayChen2378/fMRI-CLIP-MAE/releases/download/v1.0.0/NSD-mask75-checkpoints.zip)（799 MB）。包内是两名被试、种子 42/43/44、G0/G3 各自的 `best_top1.pt`，仅含可训练参数与配置。[逐文件 SHA-256 清单](results/tables/checkpoints.csv)同时记录所选轮次。解压到独立目录，避免覆盖自行训练的权重。
 2. 没有权重包时，按下文训练生成对应的 `best_top1.pt`。独立压缩包不含优化器或 `last.pt`，仅供推理和评价。
 
 假设权重包放在仓库的上一级目录，以下 PowerShell 命令会校验并解压权重，再使用一个验证样本推理。
